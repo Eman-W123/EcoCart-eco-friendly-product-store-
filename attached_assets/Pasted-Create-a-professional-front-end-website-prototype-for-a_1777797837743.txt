@@ -1,0 +1,873 @@
+Create a professional front-end website prototype for an eco-friendly product store called EcoCart.
+This is for an ICT101 Introduction to the Internet and Web Development assessment. The website must be created using HTML, CSS, and JavaScript only. Do not use any backend, database, server-side routes, payment gateway, authentication system, API integration, or real user account storage. This must be a static front-end prototype/demo website.
+The selected scenario is:
+Scenario 3: Eco-Friendly Product Store
+Design an e-commerce site for eco-friendly products, featuring a carbon footprint calculator based on product use and a customer service contact form.
+The website should demonstrate strong usability, accessibility, ethical design, privacy awareness, and professional visual presentation suitable for an Excellent / HD grade.
+
+1. Website Purpose
+Build a clean, modern, and user-friendly e-commerce-style website for EcoCart, a fictional online store that promotes sustainable living by selling eco-friendly products such as reusable bottles, bamboo toothbrushes, organic cotton bags, recycled notebooks, compostable packaging, and solar-powered accessories.
+The website should help users:
+
+
+Understand the purpose of the eco-friendly store.
+
+
+Browse featured sustainable products.
+
+
+Learn about eco-friendly services and product categories.
+
+
+Use a basic carbon footprint calculator.
+
+
+Register interest as a customer through a static register form.
+
+
+Contact customer service through a contact form.
+
+
+See clear privacy and ethical notices.
+
+
+
+2. Technology Requirements
+Use only:
+
+
+HTML5 for structure and semantic layout.
+
+
+CSS3 for styling, layout, responsiveness, colours, typography, cards, spacing, and hover effects.
+
+
+JavaScript for client-side logic only.
+
+
+JavaScript should be used for:
+
+
+Carbon footprint calculator logic.
+
+
+Contact form validation.
+
+
+Register form validation.
+
+
+Displaying success/error messages.
+
+
+Basic interactive buttons or smooth scrolling.
+
+
+No backend submission.
+
+
+No database storage.
+
+
+All forms should show a message such as:
+
+“This is a front-end prototype. No personal data has been stored or submitted.”
+
+
+3. Required Pages / Sections
+Create the website with the following pages or clearly separated sections. A multi-page static website is acceptable, but a single-page website with navigation sections is also acceptable.
+Page / Section 1: Home Page — Fully Implemented
+The Home page must be the strongest and most complete page because it is the main implementation requirement.
+Include:
+Header / Navigation Bar
+Create a professional navigation bar with:
+
+
+EcoCart logo
+
+
+Home
+
+
+Products
+
+
+Carbon Calculator
+
+
+Register
+
+
+Contact
+
+
+The navigation should be clear, sticky or fixed if possible, and mobile-friendly.
+Hero Banner
+Create a large banner section with the heading:
+Shop Sustainable. Live Greener.
+Add a short subtitle:
+Discover eco-friendly products that help reduce waste, protect the planet, and support responsible living.
+Add two call-to-action buttons:
+
+
+Explore Products
+
+
+Calculate Carbon Footprint
+
+
+Use an eco-friendly visual theme with green, white, beige, and natural tones.
+Brief Introduction
+Add a short introduction explaining:
+EcoCart is an online eco-friendly product store that offers reusable, recyclable, biodegradable, and sustainable products. The website encourages customers to make environmentally responsible choices while providing tools such as a carbon footprint calculator to raise awareness of product impact.
+Featured Products
+Show at least 4 to 6 featured product cards.
+Each card should include:
+
+
+Product image placeholder or suitable eco-style image
+
+
+Product name
+
+
+Short description
+
+
+Price
+
+
+Eco-benefit tag
+
+
+Example products:
+
+
+Reusable Stainless Steel Bottle
+Eco-benefit: Reduces single-use plastic
+
+
+Bamboo Toothbrush
+Eco-benefit: Biodegradable handle
+
+
+Organic Cotton Shopping Bag
+Eco-benefit: Reusable and washable
+
+
+Recycled Paper Notebook
+Eco-benefit: Made from recycled materials
+
+
+Compostable Food Containers
+Eco-benefit: Plastic-free packaging
+
+
+Solar Powered Charger
+Eco-benefit: Uses renewable energy
+
+
+Featured Services
+Add a section called Our Eco Services with cards for:
+
+
+Sustainable Product Shopping
+
+
+Carbon Footprint Awareness
+
+
+Eco Lifestyle Guidance
+
+
+Customer Support
+
+
+Ethical Design Notice
+Add a small section explaining:
+EcoCart avoids misleading environmental claims. Carbon calculator results are estimates only and are designed for awareness, not scientific certification.
+
+Page / Section 2: Products / Services Page — Design Prototype
+Create a visually clear products/services section.
+Organise product categories into cards:
+Product Categories
+
+
+Reusable Products
+
+
+Water bottles
+
+
+Coffee cups
+
+
+Shopping bags
+
+
+
+
+Biodegradable Products
+
+
+Bamboo cutlery
+
+
+Compostable packaging
+
+
+Eco plates
+
+
+
+
+Organic Lifestyle Products
+
+
+Organic cotton bags
+
+
+Natural skincare
+
+
+Chemical-free cleaning items
+
+
+
+
+Recycled Products
+
+
+Recycled notebooks
+
+
+Upcycled accessories
+
+
+Recycled packaging
+
+
+
+
+Each category card should include:
+
+
+Category title
+
+
+Short description
+
+
+Example products
+
+
+Eco-benefit label
+
+
+No real shopping cart or checkout is required. Buttons can say View Details or Learn More, but they do not need backend functionality.
+
+Page / Section 3: Carbon Footprint Calculator — Front-End Logic
+Create a simple carbon footprint calculator using JavaScript.
+The calculator should include these input fields:
+
+
+Product type dropdown
+
+
+Quantity used
+
+
+Usage period dropdown
+
+
+Eco-friendly alternative dropdown
+
+
+Calculate button
+
+
+Result display area
+
+
+Product Type Options
+Use these product options and demo emission factors:
+
+
+Plastic bottle — 0.08 kg CO₂ per item
+
+
+Plastic shopping bag — 0.03 kg CO₂ per item
+
+
+Paper notebook — 1.20 kg CO₂ per item
+
+
+Disposable coffee cup — 0.10 kg CO₂ per item
+
+
+Plastic food container — 0.15 kg CO₂ per item
+
+
+Usage Period Options
+
+
+Per week
+
+
+Per month
+
+
+Per year
+
+
+Calculator Logic
+Use this basic formula:
+Estimated Carbon Footprint = Quantity × Emission Factor
+If the user selects a usage period, adjust the result:
+
+
+Weekly = quantity × factor
+
+
+Monthly = quantity × factor × 4
+
+
+Yearly = quantity × factor × 52
+
+
+Show the result in this format:
+
+Estimated carbon footprint: X kg CO₂
+By choosing an eco-friendly alternative, you may reduce waste and support more sustainable consumption.
+
+Add a disclaimer below the calculator:
+
+This calculator provides an estimated result for educational purposes only. Actual carbon footprint values may vary depending on manufacturing, transportation, usage, and disposal methods.
+
+Make sure the calculator validates that quantity is greater than zero.
+
+Page / Section 4: Customer Register Page — Design Prototype
+Create a customer registration form for design purposes only.
+Fields:
+
+
+Full Name
+
+
+Email Address
+
+
+Phone Number
+
+
+Password
+
+
+Confirm Password
+
+
+Preferred Product Category dropdown
+
+
+Checkbox: “I agree to the Privacy Policy and understand this is a prototype form.”
+
+
+Register button
+
+
+Use JavaScript validation for:
+
+
+Required full name
+
+
+Valid email format
+
+
+Password and confirm password matching
+
+
+Privacy checkbox selected
+
+
+Do not store any user information. After submission, show:
+
+Registration form validated successfully. This prototype does not store personal data.
+
+Add a privacy notice:
+
+EcoCart only collects necessary information in this prototype design. No data is stored, shared, or processed.
+
+
+Page / Section 5: Customer Service Contact Form
+Create a customer support contact form.
+Fields:
+
+
+Full Name
+
+
+Email Address
+
+
+Order Number, optional
+
+
+Inquiry Type dropdown:
+
+
+Product Inquiry
+
+
+Delivery Issue
+
+
+Return or Refund
+
+
+Sustainability Question
+
+
+General Support
+
+
+
+
+Message
+
+
+Submit button
+
+
+Use JavaScript validation for:
+
+
+Required name
+
+
+Valid email
+
+
+Inquiry type selected
+
+
+Message not empty
+
+
+After submission, show:
+
+Thank you for contacting EcoCart. This is a front-end prototype, so no message has been sent or stored.
+
+Add a privacy statement:
+
+Your personal information would only be used to respond to your inquiry. This prototype does not store or share customer data.
+
+
+4. Visual Design Requirements
+Use a professional eco-friendly design style.
+Colour Palette
+Use natural and sustainable colours:
+
+
+Deep green
+
+
+Light green
+
+
+White
+
+
+Beige
+
+
+Soft brown
+
+
+Light grey
+
+
+Typography
+Use clean and readable fonts such as:
+
+
+Arial
+
+
+Poppins
+
+
+Roboto
+
+
+Open Sans
+
+
+Layout
+Use:
+
+
+Clear spacing
+
+
+Card-based layout
+
+
+Rounded corners
+
+
+Soft shadows
+
+
+Consistent alignment
+
+
+Responsive grid layout
+
+
+Mobile-friendly design
+
+
+Buttons
+Buttons should be:
+
+
+Green
+
+
+Rounded
+
+
+Clearly labelled
+
+
+Accessible
+
+
+With hover effects
+
+
+Images
+Use eco-friendly image placeholders or icons related to:
+
+
+Nature
+
+
+Leaves
+
+
+Reusable bottles
+
+
+Bamboo products
+
+
+Recycled packaging
+
+
+Sustainable shopping
+
+
+
+5. Accessibility Requirements
+Make the website accessible and inclusive.
+Include:
+
+
+Semantic HTML5 tags such as header, nav, main, section, article, footer
+
+
+Clear heading hierarchy: h1, h2, h3
+
+
+Alt text for all images
+
+
+Labels for all form fields
+
+
+Good colour contrast
+
+
+Readable font sizes
+
+
+Keyboard-friendly form controls
+
+
+Clear error messages
+
+
+Descriptive button text
+
+
+Responsive layout for mobile and desktop
+
+
+Avoid:
+
+
+Tiny text
+
+
+Low contrast colours
+
+
+Unlabelled forms
+
+
+Overcrowded layout
+
+
+Confusing navigation
+
+
+
+6. Ethical, Privacy, and Data Protection Requirements
+The website must show ethical awareness.
+Include visible statements that explain:
+
+
+The website does not store personal data.
+
+
+Forms are for prototype demonstration only.
+
+
+The carbon calculator gives estimated results only.
+
+
+Eco-friendly claims should be honest and not misleading.
+
+
+The design avoids greenwashing.
+
+
+Only necessary customer information is requested.
+
+
+Users should understand how their information would be used.
+
+
+Add a section titled:
+Our Ethical Commitment
+Text to include:
+
+EcoCart is designed with privacy, transparency, and responsible sustainability communication in mind. The website avoids misleading environmental claims and clearly states that the carbon footprint calculator provides estimated results for awareness purposes only. Customer forms request only necessary information, and this prototype does not store or share user data.
+
+
+7. Footer Requirements
+Create a professional footer with:
+
+
+EcoCart logo/name
+
+
+Short sustainability message
+
+
+Quick links
+
+
+Contact email placeholder
+
+
+Privacy notice
+
+
+Copyright line
+
+
+Example:
+
+© 2026 EcoCart. Front-end prototype for ICT101 Web Development Assessment.
+
+
+8. JavaScript Requirements
+Create simple and clean JavaScript code for:
+
+
+Carbon footprint calculator
+
+
+Contact form validation
+
+
+Register form validation
+
+
+Success and error messages
+
+
+Smooth scrolling or navigation interaction, if applicable
+
+
+Do not use complex frameworks unless the AI website builder requires them. Prefer plain HTML, CSS, and JavaScript.
+The code should be well-commented and beginner-friendly.
+
+9. Marking Criteria Alignment
+Make sure the final website clearly demonstrates the following:
+Effective and Basic Elements Included
+
+
+All required pages/sections are included.
+
+
+Home page has introduction, banner, featured services/products.
+
+
+Calculator and contact form are clearly visible.
+
+
+Register page design is included.
+
+
+Ethical Principles
+
+
+Include ethical sustainability claims.
+
+
+Avoid greenwashing.
+
+
+State calculator limitations.
+
+
+Use responsible wording.
+
+
+Home Page Implementation
+
+
+Home page is fully functional.
+
+
+Uses HTML, CSS, and JavaScript.
+
+
+Includes banner, introduction, featured products, services, and navigation.
+
+
+Includes interactive elements.
+
+
+Privacy and Data Protection
+
+
+Add privacy notices near forms.
+
+
+Do not store user data.
+
+
+Validate forms on client side.
+
+
+Collect only necessary details.
+
+
+Include clear user consent checkbox.
+
+
+Designing Tool / Style Guide
+
+
+Use consistent colours, spacing, fonts, cards, buttons, and layout.
+
+
+Make the design look like a professional wireframe/prototype.
+
+
+Keep the style consistent across all pages/sections.
+
+
+Report Presentation Support
+Also generate a short website description that can be used in the report, including:
+
+
+Website introduction
+
+
+Site structure
+
+
+Key features
+
+
+Ethical and privacy considerations
+
+
+Recommendations for future improvement
+
+
+
+10. Future Recommendations Section
+Add a final section or provide text for the report with future recommendations:
+Future improvements may include:
+
+
+Full product database
+
+
+Shopping cart and checkout
+
+
+Secure customer login
+
+
+Admin dashboard
+
+
+Real order tracking
+
+
+Verified carbon footprint data from environmental sources
+
+
+Product review system
+
+
+Live chat support
+
+
+Secure backend and encrypted data storage
+
+
+
+11. Final Output Required
+Generate:
+
+
+Complete HTML file
+
+
+Complete CSS file
+
+
+Complete JavaScript file
+
+
+Responsive design
+
+
+Beginner-friendly comments in the code
+
+
+No backend
+
+
+No database
+
+
+No payment system
+
+
+No real data storage
+
+
+Professional eco-friendly design suitable for HD-level marking
+
+
+The final website should look polished, clear, ethical, accessible, and suitable for an ICT101 front-end web development assessment.
