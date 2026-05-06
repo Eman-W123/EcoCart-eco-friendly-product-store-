@@ -1,8 +1,15 @@
 # EcoCart (Eco-Friendly Product Store)
 
-A TypeScript-first monorepo for building an eco‑friendly product store experience, including a backend API server and shared workspace packages.
+An eco‑friendly product store project built with TypeScript in a pnpm workspace (monorepo), including a backend API server and shared packages.
 
-**Repository:** https://github.com/Eman-W123/EcoCart-eco-friendly-product-store-
+- **Live Demo:** https://ecocart-store.netlify.app/
+- **Repository:** https://github.com/Eman-W123/EcoCart-eco-friendly-product-store-
+
+## About
+
+EcoCart is a sustainability-focused e-commerce project aimed at showcasing eco-friendly products in a clean, modern storefront experience. The codebase is organized as a TypeScript-first monorepo so multiple apps/services and shared libraries can evolve together.
+
+This repository currently includes an API server package and workspace tooling for typechecking and builds.
 
 ## What this project is
 
